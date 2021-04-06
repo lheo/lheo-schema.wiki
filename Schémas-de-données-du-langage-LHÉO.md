@@ -1,0 +1,1 @@
+- Définition du langage LHÉO: [définition GML](https://gitlab.com/lheo/lheo-schema/-/blob/master/definition/lheo-gml.xml)
