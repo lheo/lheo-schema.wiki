@@ -3,7 +3,7 @@
 
 
 | Élément | Type de contenu concerné | Donnée existante | Mise à niveau nécessaire | On part de 0 |
-| ------------------------ | ---------------- | ------------------------ | ----------- |
+| ------- | ------------------------ | ---------------- | ------------------------ | ----------- |
 | Code scolarité | FORMATION | x |   |   |		
 | Discipline SISE | FORMATION |	  |   | x |
 | ISCED Level | FORMATION |   |   | x |
