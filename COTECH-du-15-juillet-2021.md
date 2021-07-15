@@ -15,9 +15,9 @@ PEL restant à balayer:
 - [X] PEL-17 Ajout d'une dénomination dans les adresses https://gitlab.com/lheo/lheo-schema/-/issues/20
 - [X] PEL-38 Nouvel élément UAI https://gitlab.com/lheo/lheo-schema/-/issues/38
 - [X] PEL-34 Nouvel élément SIRET https://gitlab.com/lheo/lheo-schema/-/issues/34
+- [X] PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
 
 - PEL-12 Géolocalisation https://gitlab.com/lheo/lheo-schema/-/issues/15
-- PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
 - PEL-20 Multivaluation de langue-formation https://gitlab.com/lheo/lheo-schema/-/issues/22
 - PEL-28 Nouvel élément Code ONISEP https://gitlab.com/lheo/lheo-schema/-/issues/28
 - PEL-29 Dates de création, modification et export https://gitlab.com/lheo/lheo-schema/-/issues/29
