@@ -8,6 +8,7 @@ Lors de la dernière séance, arrêt à la PEL 15.
 
 PEL restant à balayer:
 
+-[X] PEL-13 Blocs de compétence (à revoir suite à commentaires) https://gitlab.com/lheo/lheo-schema/-/issues/16
 - PEL-11 Recrutement https://gitlab.com/lheo/lheo-schema/-/issues/14
 - PEL-12 Géolocalisation https://gitlab.com/lheo/lheo-schema/-/issues/15
 - PEL-13 Blocs de compétence (à revoir suite à commentaires) https://gitlab.com/lheo/lheo-schema/-/issues/16
