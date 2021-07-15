@@ -16,6 +16,7 @@ PEL traitées lors de cette séance:
 - [X] PEL-38 Nouvel élément UAI https://gitlab.com/lheo/lheo-schema/-/issues/38
 - [X] PEL-34 Nouvel élément SIRET https://gitlab.com/lheo/lheo-schema/-/issues/34
 - [X] PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
+- [X] PEL-43 (nouveau)  Passage à un code CERTIFINFO jusqu'à 10 caractères https://gitlab.com/lheo/lheo-schema/-/issues/42
 
 PEL restant à traiter:
 
