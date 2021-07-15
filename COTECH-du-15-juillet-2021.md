@@ -26,6 +26,7 @@ PEL restant à balayer:
 
 Éléments dont la solution technique n'est pas prête:
 
+- PEL-20 Langue multivaluée https://gitlab.com/lheo/lheo-schema/-/issues/23
 - PEL-30 Nouvel élément famille-diplome https://gitlab.com/lheo/lheo-schema/-/issues/30
 - PEL-31 Nouvel élément Spécialisation ou parcours LMD https://gitlab.com/lheo/lheo-schema/-/issues/31
 - PEL-35 Nouvel élément Enseignements https://gitlab.com/lheo/lheo-schema/-/issues/35
