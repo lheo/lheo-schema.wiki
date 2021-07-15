@@ -1,0 +1,31 @@
+---
+title: Atelier du COTECH LHÉO du 15 juillet 2021 
+author: GAS 
+date: 15 juillet 2021 
+---
+
+Lors de la dernière séance, arrêt à la PEL 15.
+
+PEL restant à balayer:
+
+- PEL-11 Recrutement https://gitlab.com/lheo/lheo-schema/-/issues/14
+- PEL-12 Géolocalisation https://gitlab.com/lheo/lheo-schema/-/issues/15
+- PEL-13 Blocs de compétence (à revoir suite à commentaires) https://gitlab.com/lheo/lheo-schema/-/issues/16
+- PEL-15 Multi Modalités FI/FA/CA/CP d’une session avec mixité des publics et cycles https://gitlab.com/lheo/lheo-schema/-/issues/18
+- PEL-17 Refonte des adresses https://gitlab.com/lheo/lheo-schema/-/issues/20
+- PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
+- PEL-20 Multivaluation de langue-formation https://gitlab.com/lheo/lheo-schema/-/issues/22
+- PEL-28 Nouvel élément Code ONISEP https://gitlab.com/lheo/lheo-schema/-/issues/28
+- PEL-29 Dates de création, modification et export https://gitlab.com/lheo/lheo-schema/-/issues/29
+- Type de formation (PEL-32 Nouvel élément formation-initiale, PEL-2) https://gitlab.com/lheo/lheo-schema/-/issues/32
+- PEL-33 Meilleures pratiques : identifiants https://gitlab.com/lheo/lheo-schema/-/issues/33
+- PEL-34 Nouvel élément SIRET https://gitlab.com/lheo/lheo-schema/-/issues/34
+- PEL-38 Nouvel élément UAI https://gitlab.com/lheo/lheo-schema/-/issues/38
+- PEL-39 Nouveaux codes pour les types de référentiels utilisés par la Caisse Des Dépôts https://gitlab.com/lheo/lheo-schema/-/issues/40
+
+Éléments dont la solution technique n'est pas prête:
+
+- PEL-30 Nouvel élément famille-diplome https://gitlab.com/lheo/lheo-schema/-/issues/30
+- PEL-31 Nouvel élément Spécialisation ou parcours LMD https://gitlab.com/lheo/lheo-schema/-/issues/31
+- PEL-35 Nouvel élément Enseignements https://gitlab.com/lheo/lheo-schema/-/issues/35
+- PEL-36 Nouvel élément Nom https://gitlab.com/lheo/lheo-schema/-/issues/36
