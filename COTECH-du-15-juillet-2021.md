@@ -12,7 +12,7 @@ PEL restant à balayer:
 - PEL-12 Géolocalisation https://gitlab.com/lheo/lheo-schema/-/issues/15
 - PEL-13 Blocs de compétence (à revoir suite à commentaires) https://gitlab.com/lheo/lheo-schema/-/issues/16
 - PEL-15 Multi Modalités FI/FA/CA/CP d’une session avec mixité des publics et cycles https://gitlab.com/lheo/lheo-schema/-/issues/18
-- PEL-17 Refonte des adresses https://gitlab.com/lheo/lheo-schema/-/issues/20
+- PEL-17 Ajout d'une dénomination dans les adresses https://gitlab.com/lheo/lheo-schema/-/issues/20
 - PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
 - PEL-20 Multivaluation de langue-formation https://gitlab.com/lheo/lheo-schema/-/issues/22
 - PEL-28 Nouvel élément Code ONISEP https://gitlab.com/lheo/lheo-schema/-/issues/28
