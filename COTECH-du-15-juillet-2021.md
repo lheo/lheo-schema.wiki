@@ -18,7 +18,6 @@ PEL restant à balayer:
 - [X] PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
 
 - PEL-12 Géolocalisation https://gitlab.com/lheo/lheo-schema/-/issues/15
-- PEL-20 Multivaluation de langue-formation https://gitlab.com/lheo/lheo-schema/-/issues/22
 - PEL-28 Nouvel élément Code ONISEP https://gitlab.com/lheo/lheo-schema/-/issues/28
 - PEL-29 Dates de création, modification et export https://gitlab.com/lheo/lheo-schema/-/issues/29
 - Type de formation (PEL-32 Nouvel élément formation-initiale, PEL-2) https://gitlab.com/lheo/lheo-schema/-/issues/32
@@ -26,7 +25,9 @@ PEL restant à balayer:
 
 Éléments dont la solution technique n'est pas prête:
 
-- PEL-20 Langue multivaluée https://gitlab.com/lheo/lheo-schema/-/issues/23
+- PEL-19 Langue multivaluée https://gitlab.com/lheo/lheo-schema/-/issues/21
+- PEL-20 Multivaluation de langue-formation https://gitlab.com/lheo/lheo-schema/-/issues/23
+
 - PEL-30 Nouvel élément famille-diplome https://gitlab.com/lheo/lheo-schema/-/issues/30
 - PEL-31 Nouvel élément Spécialisation ou parcours LMD https://gitlab.com/lheo/lheo-schema/-/issues/31
 - PEL-35 Nouvel élément Enseignements https://gitlab.com/lheo/lheo-schema/-/issues/35
