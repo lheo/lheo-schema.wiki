@@ -6,7 +6,7 @@ date: 15 juillet 2021
 
 Lors de la dernière séance, arrêt à la PEL 15.
 
-PEL restant à balayer:
+PEL traitées lors de cette séance:
 
 - [X] PEL-13 Blocs de compétence (à revoir suite à commentaires) https://gitlab.com/lheo/lheo-schema/-/issues/16
 - [X] PEL-39 Nouveaux codes pour les types de référentiels utilisés par la Caisse Des Dépôts https://gitlab.com/lheo/lheo-schema/-/issues/40
@@ -17,17 +17,17 @@ PEL restant à balayer:
 - [X] PEL-34 Nouvel élément SIRET https://gitlab.com/lheo/lheo-schema/-/issues/34
 - [X] PEL-18 Multivaluation de date-information https://gitlab.com/lheo/lheo-schema/-/issues/21
 
+PEL restant à traiter:
+
 - PEL-12 Géolocalisation https://gitlab.com/lheo/lheo-schema/-/issues/15
 - PEL-28 Nouvel élément Code ONISEP https://gitlab.com/lheo/lheo-schema/-/issues/28
 - PEL-29 Dates de création, modification et export https://gitlab.com/lheo/lheo-schema/-/issues/29
 - Type de formation (PEL-32 Nouvel élément formation-initiale, PEL-2) https://gitlab.com/lheo/lheo-schema/-/issues/32
 - PEL-33 Meilleures pratiques : identifiants https://gitlab.com/lheo/lheo-schema/-/issues/33
 
-Éléments dont la solution technique n'est pas prête:
+PEL dont la solution technique n'est pas prête:
 
-- PEL-19 Langue multivaluée https://gitlab.com/lheo/lheo-schema/-/issues/21
 - PEL-20 Multivaluation de langue-formation https://gitlab.com/lheo/lheo-schema/-/issues/23
-
 - PEL-30 Nouvel élément famille-diplome https://gitlab.com/lheo/lheo-schema/-/issues/30
 - PEL-31 Nouvel élément Spécialisation ou parcours LMD https://gitlab.com/lheo/lheo-schema/-/issues/31
 - PEL-35 Nouvel élément Enseignements https://gitlab.com/lheo/lheo-schema/-/issues/35
